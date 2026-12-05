@@ -403,3 +403,5 @@ docker compose down
 <img width="1762" height="186" alt="image" src="https://github.com/user-attachments/assets/05c50277-377f-4b3e-a67d-a5b711d69f22" />
 
 ---
+# Added screenshot in a separate word file if not loading here
+Screenshots for skilltest.docx
